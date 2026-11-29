@@ -1,4 +1,14 @@
 <!-- Başlık + dönen alt yazı (readme-typing-svg) -->
+
+<p align="center">
+  <img src="https://i.imgur.com/qdCkhMd.jpeg" width="200" alt="Sütlaç" />
+  <br/>
+  <b>Sütlaç</b> 🤍
+  <br/>
+  <sub>13 Ocak 2024'ten beri en iyi kod arkadaşım. 20 Kasım 2026'dan beri kayıp, hâlâ seni bekliyorum.</sub>
+</p>
+
+
 <h1 align="center">Selam, Ben Bora 👋</h1>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=36BCF7&center=true&vCenter=true&width=520&lines=Cybersecurity+%7C+Red+Team;Full-Stack+Web+Developer;Python+%C2%B7+Node.js+%C2%B7+React+%C2%B7+TypeScript" alt="Cybersecurity | Red Team · Full-Stack Web Developer" />
@@ -45,10 +55,3 @@
 
 ---
 
-<p align="center">
-  <img src="https://i.imgur.com/qdCkhMd.jpeg" width="200" alt="Sütlaç" />
-  <br/>
-  <b>Sütlaç</b> 🤍
-  <br/>
-  <sub>13 Ocak 2024'ten beri en iyi kod arkadaşım. 20 Kasım 2026'dan beri kayıp, hâlâ seni bekliyorum.</sub>
-</p>
