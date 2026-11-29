@@ -1,46 +1,54 @@
-<h1 align="center">Selam, Ben Bora</h1>
-<h3 align="center">IT Enthusiast</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=loriel06&label=Profile%20views&color=000000&style=plastic" alt="loriel06" /> </p>
-
-- Hâlihazırda öğrenmekte olduğum konular: **Tüm Siber Güvenlik İhtiyaç Kapsamındaki Araçlar, C++, C#**
-
-- Kendimi geliştirmek istediğim alan: **Siber Güvenlik üzerine uzman seviyede derinleşmek**
-
-- Tüm projelerimi buradan inceleyebilirsin
-
-- Bana istediğin zaman **JavaScript hata çözümlemeleri** veya **Kali Linux araçları** hakkında sorular sorabilirsin.
-
-- *Kafa dengi ve espri anlayışı yüksek biri olduğumu söyleyebilirim.*
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/boraadg" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="boraadg" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/boraadogan0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="boraadogan0" height="30" width="40" /></a>
-<a href="https://discord.gg/TZeny9pJ25" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="TZeny9pJ25" height="30" width="40" /></a>
+<!-- Başlık + dönen alt yazı (readme-typing-svg) -->
+<h1 align="center">Selam, Ben Bora 👋</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=36BCF7&center=true&vCenter=true&width=520&lines=Cybersecurity+%7C+Red+Team;Full-Stack+Web+Developer;Python+%C2%B7+Node.js+%C2%B7+React+%C2%B7+TypeScript" alt="Cybersecurity | Red Team · Full-Stack Web Developer" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=loriel06&label=Profile%20views&color=000000&style=flat-square" alt="Profile views" />
+</p>
 
-<h3 align="center">Support:</h3>
-<div style="width: 220px; margin: 0 auto; display: block;">
+### 🛡️ Hakkımda
+- 🎓 **Mehmet Akif Ersoy Üniversitesi** – İnternet ve Ağ Teknolojileri
+- 🔴 Eski **Cybersecurity Team Leader** @ HostiGo Bilişim — zafiyet analizi, raporlama, DDoS testleri, otomasyon scriptleri
+- 📚 Şu an öğreniyorum: **C++, C#** ve siber güvenliğin tüm araç seti
+- 🎯 Hedef: **Siber güvenlikte uzman seviyesine çıkmak**
+- 💬 Bana **JavaScript hata çözümlemeleri** veya **Kali Linux araçları** hakkında her şeyi sorabilirsin
+- ⚡ Kafa dengi ve espri anlayışı yüksek biri olduğumu söyleyebilirim
 
-  <a href="https://www.buymeacoffee.com/loriel" style="display: block; margin-bottom: 15px; text-align: center;">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="40" width="180" alt="Buy me a coffee" />
-  </a>
+### 🏅 Sertifikalar
+`HackerRank Node.js (Intermediate)` `HackerRank JavaScript (Intermediate)` `Cisco Network Technician Career Path` `Ethical Hacker – Level 2: Internal Network Attacks`
 
-  <div style="margin-bottom: 15px; border: 1px solid #ccc; padding: 8px; border-radius: 8px;">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=loriel06&show_icons=true&locale=en&layout=compact" alt="Top Languages" style="width: 40%; height: auto;" />
-  </div>
+### 🧰 Diller & Araçlar
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,bash,c,cpp,cs,js,ts,react,nextjs,nodejs,express,html,css,tailwind&perline=14" alt="Languages" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase,aws,linux,kali,postman&perline=14" alt="Tools" />
+</p>
 
-  <div style="margin-bottom: 15px; border: 1px solid #ccc; padding: 8px; border-radius: 8px;">
-    <img src="https://github-readme-stats.vercel.app/api?username=loriel06&show_icons=true&theme=highcontrast&locale=tr" alt="GitHub Stats" style="width: 40%; height: auto;" />
-  </div>
+### 📊 GitHub
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=loriel06&show_icons=true&theme=highcontrast&locale=tr&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=loriel06&layout=compact&theme=highcontrast&hide_border=true" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=loriel06&theme=highcontrast&hide_border=true" alt="Streak Stats" />
+</p>
 
-  <div style="border: 1px solid #ccc; padding: 8px; border-radius: 8px;">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=loriel06&theme=highcontrast" alt="Streak Stats" style="width: 40%; height: auto;" />
-  </div>
+### 🤝 Bağlantılar
+<p align="left">
+  <a href="https://instagram.com/boraadg" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.hackerrank.com/boraadogan0" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
+  <a href="https://discord.gg/TZeny9pJ25" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://www.buymeacoffee.com/loriel" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
+</p>
 
-</div>
+---
 
+<p align="center">
+  <img src="https://i.imgur.com/qdCkhMd.jpeg" width="200" alt="Sütlaç" />
+  <br/>
+  <b>Sütlaç</b> 🤍
+  <br/>
+  <sub>13 Ocak 2024'ten beri en iyi kod arkadaşım. 20 Kasım 2026'dan beri kayıp, hâlâ seni bekliyorum.</sub>
+</p>
