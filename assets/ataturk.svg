@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-labelledby="t d">
+  <title id="t">Gazi Mustafa Kemal Atatürk</title>
+  <desc id="d">Saygı ve minnetle anıyoruz. 1881 – ∞. Hayatta en hakiki mürşit ilimdir.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f17"/>
+      <stop offset="1" stop-color="#161b26"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b8892f"/>
+      <stop offset="0.5" stop-color="#f3d27a"/>
+      <stop offset="1" stop-color="#b8892f"/>
+    </linearGradient>
+    <style>
+      .name{font:italic 600 44px 'Segoe Script','Brush Script MT','Apple Chancery','URW Chancery L',cursive;fill:url(#gold)}
+      .sub{font:500 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#c9ced8;letter-spacing:4px}
+      .quote{font:italic 17px Georgia,'Times New Roman',serif;fill:#e6e8ee}
+    </style>
+  </defs>
+  <rect width="900" height="230" rx="14" fill="url(#bg)"/>
+  <rect x="0" y="0" width="900" height="5" rx="2" fill="#e30a17"/>
+  <rect x="0" y="225" width="900" height="5" rx="2" fill="#e30a17"/>
+  <!-- Ay yıldız (TBMM oranlarına yakın, basitleştirilmiş) -->
+  <g transform="translate(92 115)">
+    <circle r="38" fill="#e30a17"/>
+    <circle r="30" fill="#ffffff"/>
+    <circle cx="7.5" r="24" fill="#e30a17"/>
+    <polygon fill="#ffffff" transform="translate(16 0) rotate(-90) scale(9.5)"
+      points="0,-1 0.2245,-0.309 0.951,-0.309 0.363,0.118 0.588,0.809 0,0.382 -0.588,0.809 -0.363,0.118 -0.951,-0.309 -0.2245,-0.309"/>
+  </g>
+  <text x="510" y="62" text-anchor="middle" class="sub">SAYGI VE MİNNETLE · 1881 – ∞</text>
+  <text x="510" y="122" text-anchor="middle" class="name">Gazi Mustafa Kemal Atatürk</text>
+  <line x1="300" y1="146" x2="720" y2="146" stroke="url(#gold)" stroke-width="1.2">
+    <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="4s" repeatCount="indefinite"/>
+  </line>
+  <text x="510" y="182" text-anchor="middle" class="quote">“Hayatta en hakiki mürşit ilimdir.”</text>
+</svg>
