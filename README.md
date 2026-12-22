@@ -35,24 +35,27 @@ Developer and network/security technician based in Diyarbakır, Türkiye (open t
 
 | İlanlarda aranan | Bu profilde nerede görürsün |
 |---|---|
-| **Log analizi, SIEM mantığı, MITRE ATT&CK, olay raporu** | [loriel-log-hunter](https://github.com/LorieL06/loriel-log-hunter): 17 tespit kuralı, ATT&CK eşleme, Markdown olay raporu, Navigator katmanı |
-| **IDS / honeypot, ağ güvenliği** | [secops-network](https://github.com/LorieL06/secops-network): IDS motoru + SSH/HTTP honeypot, mTLS olay veri yolu |
+| **Log analizi, SIEM, MITRE ATT&CK, olay raporu** | [loriel-log-hunter](https://github.com/LorieL06/loriel-log-hunter) · [loriel-detection-rules](https://github.com/LorieL06/loriel-detection-rules): 27 Sigma kuralı, Splunk ve Elastic sorgusuna dönüşüm |
+| **Active Directory, Kerberos, yetkili erişim** | [loriel-ad-audit](https://github.com/LorieL06/loriel-ad-audit): Kerberoasting, AS-REP, delegasyon, yetkili grup ve eski hesap kontrolleri |
+| **Phishing analizi, SOC L1** | [loriel-phish-analyzer](https://github.com/LorieL06/loriel-phish-analyzer): SPF/DKIM/DMARC, benzer alan adı tespiti, IOC ve STIX çıktısı |
+| **Ağ, envanter ve IT destek** | [loriel-netinventory](https://github.com/LorieL06/loriel-netinventory): ağ envanteri ve değişiklik raporu · kafe sahasında POS ve yazıcı kurulumu · Cisco Network Technician |
+| **Web güvenliği, OWASP Top 10** | [loriel-shield](https://github.com/LorieL06/loriel-shield): Go ile WAF reverse proxy · [loriel-micro-waf](https://github.com/LorieL06/loriel-micro-waf) |
 | **React + TypeScript, Node.js REST API, PostgreSQL** | [loriel-helpdesk](https://github.com/LorieL06/loriel-helpdesk): IT helpdesk bilet sistemi, RBAC, audit log |
-| **Güvenli kodlama, OWASP Top 10, kimlik doğrulama** | loriel-helpdesk (argon2id, JWT + dönen refresh token, Zod, rate limit) · [loriel-micro-waf](https://github.com/LorieL06/loriel-micro-waf) |
-| **Docker, CI/CD, test** | loriel-helpdesk ve loriel-log-hunter (GitHub Actions, Vitest/pytest, CodeQL) · [secops-cicd](https://github.com/LorieL06/secops-cicd) |
-| **İzleme ve otomasyon** | [loriel-web-sentinel](https://github.com/LorieL06/loriel-web-sentinel): GitHub Actions ile uptime + SSL izleme · [env-sync](https://github.com/LorieL06/env-sync) |
-| **Ağ, donanım, POS ve kullanıcı desteği** | Kafe sahasında kasa PC, POS ve fiş yazıcısı kurulumu · Cisco Network Technician Career Path |
+| **Docker, CI/CD, test** | Tüm yeni projelerde GitHub Actions ve otomatik testler · [secops-cicd](https://github.com/LorieL06/secops-cicd) |
+| **İzleme ve otomasyon** | [loriel-web-sentinel](https://github.com/LorieL06/loriel-web-sentinel): GitHub Actions ile uptime ve SSL izleme |
 
 ### 🚀 Öne çıkan projeler · Featured projects
 
 | Proje | Ne yapar | Teknoloji |
 |---|---|---|
-| 🔎 [**loriel-log-hunter**](https://github.com/LorieL06/loriel-log-hunter) | Linux auth.log, web erişim logları ve Windows Security olaylarında brute force, şüpheli giriş, yetki yükseltme ve log silme gibi saldırı izlerini bulur; her alarmı MITRE ATT&CK tekniğine bağlar | Python, YAML kuralları, pytest, Docker |
-| 🎫 [**loriel-helpdesk**](https://github.com/LorieL06/loriel-helpdesk) | Kullanıcı, teknisyen ve admin rolleriyle IT destek bilet sistemi; her değişiklik denetim kaydına yazılır | React, TypeScript, Express, PostgreSQL, Docker Compose |
-| 🛰️ [**secops-network**](https://github.com/LorieL06/secops-network) | IDS ve honeypot'lardan gelen olayları toplayıp analiz eden SOC iskeleti | Go, NATS, Docker |
-| 🧱 [**loriel-micro-waf**](https://github.com/LorieL06/loriel-micro-waf) | Next.js için bellek içi rate limiter ve basit WAF | TypeScript |
+| 🔎 [**loriel-log-hunter**](https://github.com/LorieL06/loriel-log-hunter) | Linux, web ve Windows loglarında saldırı izlerini bulur, her alarmı MITRE ATT&CK tekniğine bağlar | Python, pytest, Docker |
+| 🧩 [**loriel-detection-rules**](https://github.com/LorieL06/loriel-detection-rules) | Testli Sigma tespit kuralları, Splunk ve Elastic sorgusuna otomatik dönüşüm | Python, pySigma, GitHub Actions |
+| 🏰 [**loriel-ad-audit**](https://github.com/LorieL06/loriel-ad-audit) | Active Directory'de riskli ayarları bulan denetim aracı, LDIF/JSON veya salt okunur LDAP | Python, ldap3 |
+| 🎣 [**loriel-phish-analyzer**](https://github.com/LorieL06/loriel-phish-analyzer) | Şüpheli e-postayı inceler, risk puanı ve IOC listesi çıkarır | Python |
+| 🛡️ [**loriel-shield**](https://github.com/LorieL06/loriel-shield) | Hız sınırı, OWASP kuralları ve Prometheus metrikleri olan WAF reverse proxy | Go |
+| 🎫 [**loriel-helpdesk**](https://github.com/LorieL06/loriel-helpdesk) | Kullanıcı, teknisyen ve admin rolleriyle IT destek bilet sistemi | React, TypeScript, Express, PostgreSQL |
+| 🛰️ [**loriel-netinventory**](https://github.com/LorieL06/loriel-netinventory) | Küçük ofis ağlarında cihaz ve servis envanteri, değişiklik ve risk raporu | Python, asyncio, SQLite |
 | 📡 [**loriel-web-sentinel**](https://github.com/LorieL06/loriel-web-sentinel) | Sıfır maliyetli uptime ve SSL sertifika izleme | Node.js, GitHub Actions |
-| 🔐 [**secops-comm**](https://github.com/LorieL06/secops-comm) | Uçtan uca şifreli mesajlaşma ve sıfır bilgi parola kasası denemesi | Rust, TypeScript, PostgreSQL |
 
 ### 🏅 Sertifikalar · Certifications
 <p align="left">
@@ -68,9 +71,9 @@ Developer and network/security technician based in Diyarbakır, Türkiye (open t
 
 ### 🧰 Teknolojiler · Tech stack
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,react,nextjs,vite,html,css,py,bash&perline=11" alt="Languages and frameworks" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,react,nextjs,vite,html,css,py,go,bash&perline=12" alt="Languages and frameworks" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,firebase,gcp,vercel,docker,githubactions,git,linux,kali,windows&perline=11" alt="Databases, cloud and tools" />
+  <img src="https://skillicons.dev/icons?i=postgres,firebase,gcp,vercel,docker,githubactions,git,linux,kali,windows&perline=12" alt="Databases, cloud and tools" />
 </p>
 
 - **Güvenlik araçları:** Nmap, Wireshark, Metasploit (lab), Burp Suite temelleri, Kali Linux, firewall yapılandırması
