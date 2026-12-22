@@ -1,6 +1,5 @@
-<!-- Atatürk anma köşesi -->
 <p align="center">
-  <img src="./assets/ataturk.svg" width="100%" alt="Gazi Mustafa Kemal Atatürk · 1881 – ∞ · Hayatta en hakiki mürşit ilimdir." />
+  <img src="./assets/ataturk.svg" width="100%" alt="Gazi Mustafa Kemal Atatürk · 1881 - ∞ · Hayatta en hakiki mürşit ilimdir." />
 </p>
 
 <h2 align="center">Bora Doğan · LorieL</h2>
@@ -19,9 +18,9 @@
 ---
 
 ### 🛡️ Hakkımda · About
-- 🎓 **Mehmet Akif Ersoy Üniversitesi** · İnternet ve Ağ Teknolojileri (2025 – devam). İlgili dersler: Ağ Güvenliği, Veri Güvenliği, Web Tasarımı
-- 💼 **Freelance web geliştirici (2024 – devam):** her gün kullanılan bir kafenin QR menü, sipariş, mutfak ve kasa sistemini kurdum ve yönetiyorum; POS cihazı ve termal yazıcı kurulumunu sahada yaptım
-- 🔐 **Siber güvenlik ekip lideri (gönüllü)** · HostiGo, Discord tabanlı hosting topluluğu (Ağu 2025 – Oca 2026): firewall sorumluluğu olan yönetici, üyelere sunucu ve hesap güvenliği desteği
+- 🎓 **Mehmet Akif Ersoy Üniversitesi** · İnternet ve Ağ Teknolojileri (2025 - devam). İlgili dersler: Ağ Güvenliği, Veri Güvenliği, Web Tasarımı
+- 💼 **Freelance web geliştirici (2024 - devam):** her gün kullanılan bir kafenin QR menü, sipariş, mutfak ve kasa sistemini kurdum ve yönetiyorum; POS cihazı ve termal yazıcı kurulumunu sahada yaptım
+- 🔐 **Siber güvenlik ekip lideri (gönüllü)** · HostiGo, Discord tabanlı hosting topluluğu (Ağu 2025 - Oca 2026): firewall sorumluluğu olan yönetici, üyelere sunucu ve hesap güvenliği desteği
 - 🎯 Aradığım roller: **Junior yazılım geliştirici**, **IT destek / ağ teknisyeni**, **SOC / siber güvenlik stajyeri**
 - 📚 Şu an öğreniyorum: **C++, C#**, SIEM ve olay müdahalesi
 
