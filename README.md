@@ -18,7 +18,7 @@
   <img src="https://komarev.com/ghpvc/?username=loriel06&label=Profile%20views&color=000000&style=flat-square" alt="Profile views" />
 </p>
 
-### 🛡️ Hakkımda
+### 🛡️ Hakkımda | loriel.software
 - 🎓 **Mehmet Akif Ersoy Üniversitesi** – İnternet ve Ağ Teknolojileri
 - 🔴 Eski **Cybersecurity Team Leader** @ HostiGo Bilişim — zafiyet analizi, raporlama, DDoS testleri, otomasyon scriptleri
 - 📚 Şu an öğreniyorum: **C++, C#** ve siber güvenliğin tüm araç seti
