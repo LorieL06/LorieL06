@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/ataturk.svg" width="100%" alt="Gazi Mustafa Kemal Atatürk · 1881 - ∞ · Hayatta en hakiki mürşit ilimdir." />
-</p>
-
 # Bora Doğan
 
 Burdur Mehmet Akif Ersoy Üniversitesi'nde İnternet ve Ağ Teknolojileri okuyorum. Diyarbakır'da yaşıyorum, uzaktan da çalışırım. SOC analistliği (L1), siber güvenlik stajı ve IT destek işi arıyorum.
@@ -38,3 +34,7 @@ Cisco Network Technician Career Path, Udemy Ethical Hacking Level 2 ve Network P
 I study Internet and Network Technologies and live in Diyarbakır, Türkiye. I am looking for a SOC analyst (L1), cybersecurity internship or IT support job, remote or local. I built the ordering, till and receipt printing system a café uses every day, and set up its till PC, POS device and printers. The projects above cover log analysis, Sigma rules, phishing triage and Active Directory checks.
 
 </details>
+
+<p align="center">
+  <img src="./assets/ataturk.svg" width="100%" alt="Gazi Mustafa Kemal Atatürk · 1881 - ∞ · Hayatta en hakiki mürşit ilimdir." />
+</p>
